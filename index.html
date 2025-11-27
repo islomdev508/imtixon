@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind Imtihon</title>
+
+    <!-- TO‘G‘RI CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- NAV -->
+    <nav class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white text-center py-10 shadow-lg">
+        <h1 class="font-extrabold text-4xl tracking-wide">Tailwind CSS Imtihon</h1>
+        <p class="opacity-90 mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum temporibus adipisci.</p>
+    </nav>
+
+    <!-- 1-BO‘LIM -->
+    <section class="container mx-auto mt-10 bg-white shadow-xl p-8 rounded-2xl">
+        <h1 class="text-blue-600 font-bold text-3xl mb-2">1. Form</h1>
+        <p class="text-gray-600 mb-4">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+        <form class="border-2 border-dashed border-gray-300 rounded-xl p-6 hover:border-blue-500 transition">
+            <label class="font-semibold">Email manzil</label>
+            <input type="email" class="w-full mt-2 p-3 rounded-lg border border-gray-300 focus:ring-2
+             focus:ring-blue-600 outline-none" placeholder="Emailingizni kiriting...">
+
+            <div class="mt-3">
+                <input type="checkbox" id="cb">
+                <label for="cb">Lorem ipsum dolor.</label>
+            </div>
+
+            <button class="w-full bg-blue-600 hover:bg-blue-700 transition font-bold 
+            text-white text-xl h-12 rounded-lg mt-4">Submit</button>
+        </form>
+    </section>
+
+    <!-- 2-BO‘LIM -->
+    <section class="container mx-auto mt-10 bg-white shadow-xl p-8 rounded-2xl">
+        <h1 class="text-blue-600 font-bold text-3xl mb-2">2. Alignment</h1>
+        <p class="text-gray-600 mb-4">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+        <div class="w-full bg-gray-200 py-16 rounded-lg flex justify-center">
+            <button class="bg-blue-600 hover:bg-blue-700 transition p-3 px-6 rounded-lg text-white shadow-md">
+                Markaz
+            </button>
+        </div>
+
+        <textarea class="border-2 border-gray-300 rounded-lg w-full p-3 mt-4 focus:ring-2
+        focus:ring-blue-600 outline-none" placeholder="Tailwind CSS kodlari..."></textarea>
+    </section>
+
+    <!-- 3-BO‘LIM -->
+    <section class="container mx-auto mt-10 bg-white shadow-xl p-8 rounded-2xl">
+        <h1 class="text-blue-600 font-bold text-3xl mb-2">3. Button Komponenti</h1>
+        <p class="text-gray-600 mb-4">Lorem ipsum dolor sit amet consectetur.</p>
+
+        <div class="space-x-3 py-3">
+            <button class="bg-blue-600 hover:bg-blue-700 transition p-3 px-5 text-white font-bold rounded-md shadow">Primary</button>
+            <button class="bg-gray-600 hover:bg-gray-700 transition p-3 px-5 text-white font-bold rounded-md shadow">Secondary</button>
+            <button class="bg-gray-300 text-gray-500 p-3 px-5 font-bold rounded-md cursor-not-allowed">Disabled</button>
+        </div>
+
+        <textarea class="border-2 border-gray-300 rounded-lg w-full p-3 mt-4 focus:ring-2
+        focus:ring-blue-500 outline-none" placeholder="Buttonlar uchun Tailwind kodlari..."></textarea>
+    </section>
+
+    <!-- 4-BO‘LIM -->
+    <section class="container mx-auto mt-10 bg-white shadow-xl p-8 rounded-2xl">
+        <h1 class="text-blue-600 font-bold text-3xl mb-2">4. FLEXBOX</h1>
+        <p class="text-gray-600 mb-4">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+        <div class="border-dashed border-2 border-gray-400 rounded-2xl p-6 flex justify-center gap-10">
+            <a href="#" class="text-blue-600 hover:text-blue-800 font-semibold transition">Home</a>
+            <a href="#" class="text-blue-600 hover:text-blue-800 font-semibold transition">About</a>
+            <a href="#" class="text-blue-600 hover:text-blue-800 font-semibold transition">Service</a>
+            <a href="#" class="text-blue-600 hover:text-blue-800 font-semibold transition">Contact</a>
+        </div>
+    </section>
+
+    <!-- 5-BO‘LIM -->
+    <section class="container mx-auto mt-10 bg-white shadow-xl p-8 rounded-2xl">
+        <h1 class="text-blue-600 font-bold text-3xl mb-4">5. Tailwind Grid</h1>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5">
+            <div class="bg-green-400 p-5 text-center rounded-xl shadow text-white font-bold">Grid Element – 1</div>
+            <div class="bg-green-400 p-5 text-center rounded-xl shadow text-white font-bold">Grid Element – 2</div>
+            <div class="bg-green-400 p-5 text-center rounded-xl shadow text-white font-bold">Grid Element – 3</div>
+        </div>
+    </section>
+
+    <!-- 6-BO‘LIM -->
+    <section class="container mx-auto mt-10 text-center">
+        <button class="bg-green-600 hover:bg-green-700 transition text-white p-4 px-6 rounded-xl text-xl shadow-lg">
+            <i class="fa-brands fa-telegram"></i> Imtihonni Yakunlash
+        </button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black text-white text-center py-6 mt-10">
+        <p>© 2025 | Tailwind Imtihon — Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+</body>
+
+</html>
